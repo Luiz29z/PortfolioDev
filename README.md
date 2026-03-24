@@ -1,6 +1,6 @@
 # Portfólio Dev 👨🏻‍💻
 
-![preview](./.github/preview1.png)
+![preview](./.github/preview.png)
 
 > Formação Full-Stack: Avançando no HTML e CSS: Layout com CSS (desafio prático)
 
